@@ -25,7 +25,7 @@ public class Autovermietung extends Fahrzeug{
             System.out.println("Kennzeichen: " + fahrzeug.getKennzeichen());
             System.out.println("Sitzplätze: " + fahrzeug.getSitzplaetze());
 
-            if (fahrzeug.isVermietet() == true) {
+            if (fahrzeug.isVermietet()) {
                 System.out.println("Status: Vermietet");
             } else {
                 System.out.println("Status: Verfügbar");
@@ -41,7 +41,7 @@ public class Autovermietung extends Fahrzeug{
 
         for (Fahrzeug fahrzeug : fahrzeuge) {
 
-            if (fahrzeug.getKennzeichen().equals(kennzeichen)) {
+            if (fahrzeug.getKennzeichen().equalsIgnoreCase(kennzeichen)) {
                 return fahrzeug;
             }
         }

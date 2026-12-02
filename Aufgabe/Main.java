@@ -47,7 +47,7 @@ public class Main {
                     } else if (fahrzeug.isVermietet()) {
                         System.out.println("Fahrzeug ist bereits vermietet!");
                     } else {
-                        fahrzeug.setVermietet(false);
+                        fahrzeug.setVermietet(true);
                         System.out.println("Fahrzeug wurde gemietet!");
                         System.out.println("Preis pro Tag: " + fahrzeug.berechneMietPreisProTag());
                     }
